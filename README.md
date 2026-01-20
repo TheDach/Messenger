@@ -1,3 +1,9 @@
+## 📋 О проекте
+Мессенджер с использованием Firebase<br>
+Для работы приложения необходимо положить конфигурационный файл google-services.json в дирекуторию **app** <br>
+Файл на официальном сайте Firebase<br>
+Документация: https://firebase.google.com/docs/database/android/start?authuser=0#java
+
 # 📱 Скриншоты приложения Messenger
 
 <div align="center">
